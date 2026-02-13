@@ -31,7 +31,7 @@
     "@firecamp/utils": "^0.0.24",
     "browser-or-node": "^2.0.0",
     "eventemitter3": "^5.0.1",
-    "nanoid": "3.3.4"
+    "nanoid": "3.3.8"
   },
   "devDependencies": {
     "@types/chrome": "^0.0.204",
@@ -52,7 +52,7 @@
     "standard-version": "^9.0.0",
     "ts-jest": "^28.0.7",
     "ts-node": "^10.9.1",
-    "tsup": "^6.7.0",
+    "tsup": "^8.3.5",
     "typedoc": "^0.23.8",
     "typescript": "^4.7.4"
   }
